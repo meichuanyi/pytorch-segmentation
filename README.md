@@ -117,7 +117,7 @@ The predictions will be saved as `.png` images using the default palette in the 
 
 <p align="center"><img src="images/colour_scheme.png" align="center" width="550"></p>
 
-Here are the parameters availble for inference:
+Here are the parameters available for inference:
 ```
 --output       The folder where the results will be saved (default: outputs).
 --extension    The extension of the images to segment (default: jpg).
